@@ -4,9 +4,16 @@
   <%= f.error_notification %>
 
   <div class="form-inputs">
-    <%= f.input :email,
+    <%= f.input :name,
                 required: true,
                 autofocus: true,
+                input_html: { autocomplete: "name" } %>
+    <%= f.input :country,
+                as: :string,
+                required: true,
+                input_html: { autocomplete: "country-name" } %>
+    <%= f.input :email,
+                required: true,
                 input_html: { autocomplete: "email" }%>
     <%= f.input :password,
                 required: true,
