@@ -6,4 +6,12 @@ class User < ApplicationRecord
 
   has_many :orders, dependent: :destroy
   has_many :order_items, through: :orders
+
+  def current_cart
+    orders.cart.first_or_create!
+  end
+
+  def cart_items_count
+    current_cart.items_count
+  end
 end

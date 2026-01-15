@@ -1,0 +1,51 @@
+<div class="container py-5">
+  <div class="row">
+    <div class="col-md-6 mb-4 mb-md-0">
+      <img src="<%= @product.image_url %>"
+           class="img-fluid rounded shadow"
+           alt="<%= @product.name %>"
+           style="width: 100%; max-height: 500px; object-fit: cover;">
+    </div>
+
+    <div class="col-md-6">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><%= link_to "Products", products_path %></li>
+          <li class="breadcrumb-item active" aria-current="page"><%= @product.category %></li>
+        </ol>
+      </nav>
+
+      <span class="badge bg-secondary mb-2"><%= @product.category %></span>
+      <h1 class="mb-3"><%= @product.name %></h1>
+
+      <p class="display-6 text-primary mb-4">
+        $<%= number_with_precision(@product.price_dollars, precision: 2) %>
+      </p>
+
+      <% if user_signed_in? %>
+        <%= button_to order_items_path(product_id: @product.id),
+            method: :post,
+            class: "btn btn-primary btn-lg w-100" do %>
+          <i class="fa-solid fa-cart-plus me-2"></i>Add to Cart
+        <% end %>
+      <% else %>
+        <%= link_to new_user_session_path, class: "btn btn-primary btn-lg w-100" do %>
+          <i class="fa-solid fa-sign-in-alt me-2"></i>Sign in to Add to Cart
+        <% end %>
+      <% end %>
+
+      <hr class="my-4">
+
+      <div class="d-flex align-items-center text-muted">
+        <i class="fa-solid fa-truck me-2"></i>
+        <small>Free shipping on orders over $50</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-4">
+    <%= link_to products_path, class: "btn btn-outline-secondary" do %>
+      <i class="fa-solid fa-arrow-left me-2"></i>Back to Products
+    <% end %>
+  </div>
+</div>

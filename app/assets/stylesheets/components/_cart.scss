@@ -1,0 +1,30 @@
+// Cart badge in navbar
+.cart-badge {
+  font-size: 0.65rem;
+  padding: 0.25em 0.5em;
+}
+
+// Cart item styling
+.cart-item {
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+  }
+}
+
+// Cart summary card
+.cart-summary {
+  position: sticky;
+  top: 20px;
+}
+
+// Product card hover effect
+.product-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+}
