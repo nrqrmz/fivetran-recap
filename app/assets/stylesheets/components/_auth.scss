@@ -1,0 +1,30 @@
+.auth-card {
+  border: none;
+  border-radius: 1rem;
+
+  .form-actions {
+    margin-top: 1.5rem;
+  }
+}
+
+.auth-links {
+  text-align: center;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+
+  a {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: $gray;
+    text-decoration: none;
+
+    &:hover {
+      color: $blue;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
