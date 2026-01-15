@@ -30,10 +30,10 @@ products = [
   { name: "Yoga Mat Premium", category: "Sports", price_cents: 4499, image_url: "https://images.unsplash.com/photo-1592709823125-a191f07a2a5e?w=800" },
 
   # Books
-  { name: "Bestseller Fiction Novel", category: "Books", price_cents: 2499, image_url: "https://images.unsplash.com/photo-1677230986567-806de95c3d05?w=800" },
+  { name: "Bestseller Fiction Novel", category: "Books", price_cents: 2499, image_url: "https://images.unsplash.com/photo-1610116306796-6fea9f4fae38?w=800" },
   { name: "Self-Help Masterclass", category: "Books", price_cents: 1999, image_url: "https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?w=800" },
   { name: "Photography Art Book", category: "Books", price_cents: 4999, image_url: "https://images.unsplash.com/photo-1519791883288-dc8bd696e667?w=800" },
-  { name: "Cooking Recipe Collection", category: "Books", price_cents: 3499, image_url: "https://images.unsplash.com/photo-1522008342704-6b265b549c37?w=800" }
+  { name: "Cooking Recipe Collection", category: "Books", price_cents: 3499, image_url: "https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=800" }
 ]
 
 products.each do |product_attrs|
