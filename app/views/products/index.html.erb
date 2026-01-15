@@ -1,0 +1,18 @@
+<div class="container py-5">
+  <h1 class="mb-4">Products</h1>
+
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+    <% @products.each do |product| %>
+      <div class="col">
+        <div class="card h-100">
+          <img src="<%= product.image_url %>" class="card-img-top" alt="<%= product.name %>" style="height: 200px; object-fit: cover;">
+          <div class="card-body">
+            <span class="badge bg-secondary mb-2"><%= product.category %></span>
+            <h5 class="card-title"><%= product.name %></h5>
+            <p class="card-text fw-bold text-primary">$<%= number_with_precision(product.price_cents / 100.0, precision: 2) %></p>
+          </div>
+        </div>
+      </div>
+    <% end %>
+  </div>
+</div>
